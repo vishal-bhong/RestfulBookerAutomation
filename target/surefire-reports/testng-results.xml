@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="15" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-27T14:54:07 IST" name="Restful Booker API Suite" finished-at="2026-12-27T14:56:35 IST" duration-ms="147637">
+    <groups>
+      <group name="negative">
+        <method signature="BookingExtendedTest.deleteWithoutToken()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="deleteWithoutToken" class="tests.BookingExtendedTest"/>
+        <method signature="BookingExtendedTest.invalidLoginDoesNotReturnToken()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="invalidLoginDoesNotReturnToken" class="tests.BookingExtendedTest"/>
+        <method signature="BookingExtendedTest.patchWithoutToken()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="patchWithoutToken" class="tests.BookingExtendedTest"/>
+        <method signature="BookingTest.getUnknownBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" name="getUnknownBooking" class="tests.BookingTest"/>
+        <method signature="BookingTest.updateWithoutAuthentication()[pri:0, instance:tests.BookingTest@3e58a80e]" name="updateWithoutAuthentication" class="tests.BookingTest"/>
+      </group> <!-- negative -->
+      <group name="auth">
+        <method signature="BookingExtendedTest.deleteWithoutToken()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="deleteWithoutToken" class="tests.BookingExtendedTest"/>
+        <method signature="BookingExtendedTest.invalidLoginDoesNotReturnToken()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="invalidLoginDoesNotReturnToken" class="tests.BookingExtendedTest"/>
+        <method signature="BookingExtendedTest.patchWithoutToken()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="patchWithoutToken" class="tests.BookingExtendedTest"/>
+      </group> <!-- auth -->
+      <group name="data-driven">
+        <method signature="BookingExtendedTest.createWithDifferentPrices(int,boolean)[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="createWithDifferentPrices" class="tests.BookingExtendedTest"/>
+      </group> <!-- data-driven -->
+      <group name="contract">
+        <method signature="BookingExtendedTest.validateCreateResponse()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="validateCreateResponse" class="tests.BookingExtendedTest"/>
+      </group> <!-- contract -->
+      <group name="query">
+        <method signature="BookingExtendedTest.findBookingByFirstName()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="findBookingByFirstName" class="tests.BookingExtendedTest"/>
+      </group> <!-- query -->
+      <group name="positive">
+        <method signature="BookingExtendedTest.createWithDifferentPrices(int,boolean)[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="createWithDifferentPrices" class="tests.BookingExtendedTest"/>
+        <method signature="BookingExtendedTest.findBookingByFirstName()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="findBookingByFirstName" class="tests.BookingExtendedTest"/>
+        <method signature="BookingExtendedTest.validateCreateResponse()[pri:0, instance:tests.BookingExtendedTest@6379eb]" name="validateCreateResponse" class="tests.BookingExtendedTest"/>
+        <method signature="BookingSchemaTest.validateBookingSchema()[pri:0, instance:tests.BookingSchemaTest@4cc451f2]" name="validateBookingSchema" class="tests.BookingSchemaTest"/>
+        <method signature="BookingTest.createAndGetBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" name="createAndGetBooking" class="tests.BookingTest"/>
+        <method signature="BookingTest.deleteBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" name="deleteBooking" class="tests.BookingTest"/>
+        <method signature="BookingTest.patchBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" name="patchBooking" class="tests.BookingTest"/>
+        <method signature="BookingTest.updateBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" name="updateBooking" class="tests.BookingTest"/>
+      </group> <!-- positive -->
+    </groups>
+    <test started-at="2026-12-27T14:54:07 IST" name="Backend Validations" finished-at="2026-12-27T14:56:35 IST" duration-ms="147637">
+      <class name="tests.BookingTest">
+        <test-method is-config="true" signature="setupClients()[pri:0, instance:tests.BookingTest@3e58a80e]" started-at="2026-12-27T14:54:07 IST" name="setupClients" finished-at="2026-12-27T14:54:07 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClients -->
+        <test-method signature="createAndGetBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" started-at="2026-12-27T14:54:07 IST" name="createAndGetBooking" finished-at="2026-12-27T14:54:21 IST" duration-ms="14301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createAndGetBooking -->
+        <test-method signature="deleteBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" started-at="2026-12-27T14:54:22 IST" name="deleteBooking" finished-at="2026-12-27T14:54:33 IST" duration-ms="11652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteBooking -->
+        <test-method signature="getUnknownBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" started-at="2026-12-27T14:54:33 IST" name="getUnknownBooking" finished-at="2026-12-27T14:54:36 IST" duration-ms="3157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUnknownBooking -->
+        <test-method signature="patchBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" started-at="2026-12-27T14:54:36 IST" name="patchBooking" finished-at="2026-12-27T14:54:44 IST" duration-ms="7853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- patchBooking -->
+        <test-method signature="updateBooking()[pri:0, instance:tests.BookingTest@3e58a80e]" started-at="2026-12-27T14:54:44 IST" name="updateBooking" finished-at="2026-12-27T14:54:55 IST" duration-ms="11073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateBooking -->
+        <test-method signature="updateWithoutAuthentication()[pri:0, instance:tests.BookingTest@3e58a80e]" started-at="2026-12-27T14:54:55 IST" name="updateWithoutAuthentication" finished-at="2026-12-27T14:55:03 IST" duration-ms="7840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateWithoutAuthentication -->
+      </class> <!-- tests.BookingTest -->
+      <class name="tests.BookingSchemaTest">
+        <test-method signature="validateBookingSchema()[pri:0, instance:tests.BookingSchemaTest@4cc451f2]" started-at="2026-12-27T14:55:03 IST" name="validateBookingSchema" finished-at="2026-12-27T14:55:11 IST" duration-ms="7827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateBookingSchema -->
+        <test-method is-config="true" signature="setupClients()[pri:0, instance:tests.BookingSchemaTest@4cc451f2]" started-at="2026-12-27T14:55:03 IST" name="setupClients" finished-at="2026-12-27T14:55:03 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClients -->
+      </class> <!-- tests.BookingSchemaTest -->
+      <class name="tests.BookingExtendedTest">
+        <test-method is-config="true" signature="setupClients()[pri:0, instance:tests.BookingExtendedTest@6379eb]" started-at="2026-12-27T14:55:11 IST" name="setupClients" finished-at="2026-12-27T14:55:11 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClients -->
+        <test-method signature="createWithDifferentPrices(int,boolean)[pri:0, instance:tests.BookingExtendedTest@6379eb]" started-at="2026-12-27T14:55:11 IST" name="createWithDifferentPrices" data-provider="bookingPrices" finished-at="2026-12-27T14:55:28 IST" duration-ms="16632" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createWithDifferentPrices -->
+        <test-method signature="createWithDifferentPrices(int,boolean)[pri:0, instance:tests.BookingExtendedTest@6379eb]" started-at="2026-12-27T14:55:28 IST" name="createWithDifferentPrices" data-provider="bookingPrices" finished-at="2026-12-27T14:55:36 IST" duration-ms="8084" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2500]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createWithDifferentPrices -->
+        <test-method signature="createWithDifferentPrices(int,boolean)[pri:0, instance:tests.BookingExtendedTest@6379eb]" started-at="2026-12-27T14:55:36 IST" name="createWithDifferentPrices" data-provider="bookingPrices" finished-at="2026-12-27T14:55:41 IST" duration-ms="5202" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9999]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createWithDifferentPrices -->
+        <test-method signature="deleteWithoutToken()[pri:0, instance:tests.BookingExtendedTest@6379eb]" started-at="2026-12-27T14:55:41 IST" name="deleteWithoutToken" finished-at="2026-12-27T14:55:59 IST" duration-ms="17656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteWithoutToken -->
+        <test-method signature="findBookingByFirstName()[pri:0, instance:tests.BookingExtendedTest@6379eb]" started-at="2026-12-27T14:55:59 IST" name="findBookingByFirstName" finished-at="2026-12-27T14:56:17 IST" duration-ms="18729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findBookingByFirstName -->
+        <test-method signature="invalidLoginDoesNotReturnToken()[pri:0, instance:tests.BookingExtendedTest@6379eb]" started-at="2026-12-27T14:56:17 IST" name="invalidLoginDoesNotReturnToken" finished-at="2026-12-27T14:56:19 IST" duration-ms="1935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginDoesNotReturnToken -->
+        <test-method signature="patchWithoutToken()[pri:0, instance:tests.BookingExtendedTest@6379eb]" started-at="2026-12-27T14:56:19 IST" name="patchWithoutToken" finished-at="2026-12-27T14:56:30 IST" duration-ms="10738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- patchWithoutToken -->
+        <test-method signature="validateCreateResponse()[pri:0, instance:tests.BookingExtendedTest@6379eb]" started-at="2026-12-27T14:56:30 IST" name="validateCreateResponse" finished-at="2026-12-27T14:56:35 IST" duration-ms="4847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCreateResponse -->
+      </class> <!-- tests.BookingExtendedTest -->
+    </test> <!-- Backend Validations -->
+  </suite> <!-- Restful Booker API Suite -->
+</testng-results>

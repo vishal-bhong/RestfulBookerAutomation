@@ -1,0 +1,16 @@
+validation\BookingValidator.class
+api\AuthClient.class
+listeners\TestExecutionListener.class
+api\ShortApiLogFilter.class
+pojo\AuthResponse.class
+api\ApiClient.class
+tests\BaseTest.class
+pojo\CreateBookingResponse.class
+data\BookingData.class
+config\ConfigReader.class
+pojo\Booking.class
+pojo\BookingDates.class
+tests\BookingSchemaTest.class
+tests\BookingTest.class
+api\BookingClient.class
+tests\BookingExtendedTest.class
